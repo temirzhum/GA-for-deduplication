@@ -1,22 +1,28 @@
 # Using genetic algorithm to determine parameters for Rabin fingerprint deduplication
 
+A Python implementation of content-defined data deduplication using Rabin fingerprinting, with a Microbial Genetic Algorithm (GA) to optimize fingerprinting parameters.
 
+The project explores how evolutionary optimization can improve data deduplication by evolving parameters such as polynomial degree, polynomial selection, sliding window size, mask degree, and minimum and maximum chunk sizes.
 
-Микробный генетический алгоритм подбирает параметры Rabin fingerprint для дедупликации данных. Фитнес — процент сэкономленного места после дедупликации тестового файла.
+# Key Features
 
-# Эволюционирующие параметры
+-Rabin Fingerprinting: Content-defined chunking using polynomial arithmetic over GF(2).
+-Data Deduplication: Identifies and stores unique data chunks using hash-based identification.
+-Microbial Genetic Algorithm: Evolves Rabin fingerprint parameters through microbial selection, crossover, and mutation.
+-Fitness Evaluation: Measures deduplication performance based on storage space reduction.
+-File Restoration: Reconstructs original files from their stored chunks.
 
-Степень и сам примитивный полином, размер скользящего окна, маска, минимальный и максимальный размер чанка.
+# Experiments
 
-# Требования
+The algorithm was tested on files containing 30% duplicated data. Experiments explored the impact of different Rabin fingerprint configurations on deduplication efficiency and GA convergence.
 
-Python 3.8+
-numpy, matplotlib
+The best-performing candidate achieved a fitness score of 7.33614, compared to 0 for the initial randomly generated configuration.
 
-# Запуск
+# Technologies
 
-Запустите файл microbial_GA.py
+Python
+-Genetic Algorithms
+-Rabin Fingerprinting
+-Polynomial Arithmetic over GF(2)
+-Data Deduplication
 
-Скрипт запускает GA (популяция 10, 200 турниров) используя заранее сгенерированный файл (150 КБ, 30% дубликатов), выводит лучшего кандидата и строит график фитнеса по итерациям.
-
-Подробности и результаты в отчёте GAForDedup.pdf.
