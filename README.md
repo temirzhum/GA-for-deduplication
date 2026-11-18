@@ -6,11 +6,11 @@ The project explores how evolutionary optimization can improve data deduplicatio
 
 # Key Features
 
--Rabin Fingerprinting: Content-defined chunking using polynomial arithmetic over GF(2).
--Data Deduplication: Identifies and stores unique data chunks using hash-based identification.
--Microbial Genetic Algorithm: Evolves Rabin fingerprint parameters through microbial selection, crossover, and mutation.
--Fitness Evaluation: Measures deduplication performance based on storage space reduction.
--File Restoration: Reconstructs original files from their stored chunks.
+1. Rabin Fingerprinting: Content-defined chunking using polynomial arithmetic over GF(2).
+2. Data Deduplication: Identifies and stores unique data chunks using hash-based identification.
+3. Microbial Genetic Algorithm: Evolves Rabin fingerprint parameters through microbial selection, crossover, and mutation.
+4. Fitness Evaluation: Measures deduplication performance based on storage space reduction.
+5. File Restoration: Reconstructs original files from their stored chunks.
 
 # Experiments
 
@@ -21,8 +21,8 @@ The best-performing candidate achieved a fitness score of 7.33614, compared to 0
 # Technologies
 
 Python
--Genetic Algorithms
--Rabin Fingerprinting
--Polynomial Arithmetic over GF(2)
--Data Deduplication
+1. Genetic Algorithms
+2. Rabin Fingerprinting
+3. Polynomial Arithmetic over GF(2)
+4. Data Deduplication
 
